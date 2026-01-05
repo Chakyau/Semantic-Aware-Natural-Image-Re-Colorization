@@ -1,0 +1,23 @@
+# datasets / images
+raw_images/
+data/
+datasets/
+
+# training outputs
+runs/
+logs/
+outputs/
+
+# weights / checkpoints
+weights/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# cache / env
+__pycache__/
+.venv/
+.env
+.idea/
+.vscode/
